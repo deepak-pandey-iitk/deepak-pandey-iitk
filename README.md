@@ -1,8 +1,10 @@
 # Deepak Pandey
 
+**ANRF-CII Prime Minister's Fellow for Doctoral Research**
+
 I design medical devices, medical products and medical robots that work close to the human body with more precision and safety.
 
-PhD researcher in the Department of Design, IIT Kanpur, and ANRF-CII Prime Minister's Fellow for Doctoral Research. I work in the IDEA Lab with [Prof. J. Ramkumar](https://home.iitk.ac.in/~jrkumar/).
+PhD researcher in the Department of Design, IIT Kanpur. I work in the IDEA Lab with [Prof. J. Ramkumar](https://home.iitk.ac.in/~jrkumar/).
 
 ### What I work on
 
