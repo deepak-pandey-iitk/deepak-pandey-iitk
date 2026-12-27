@@ -25,4 +25,4 @@ Python, machine learning, Arduino, SolidWorks, G-code, Origin, ImageJ, LaTeX. Cu
 
 ### Find me
 
-[Website](https://deepakpandey8785-cpu.github.io) | [Google Scholar](https://scholar.google.com/citations?user=cfPjW40AAAAJ) | [LinkedIn](https://www.linkedin.com/in/deepak-pandey-817474114/) | [deepaka24@iitk.ac.in](mailto:deepaka24@iitk.ac.in)
+[Website](https://deepak-pandey-iitk.github.io) | [Google Scholar](https://scholar.google.com/citations?user=cfPjW40AAAAJ) | [LinkedIn](https://www.linkedin.com/in/deepak-pandey-817474114/) | [deepaka24@iitk.ac.in](mailto:deepaka24@iitk.ac.in)
